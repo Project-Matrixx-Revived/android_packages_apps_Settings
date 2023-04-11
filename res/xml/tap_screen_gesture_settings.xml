@@ -33,4 +33,14 @@
         settings:keywords="@string/keywords_gesture"
         settings:controller="com.android.settings.gestures.TapScreenGesturePreferenceController" />
 
+    <PreferenceCategory
+        android:key="gesture_tap_category"
+        android:title="@string/ambient_display_tap_screen_summary" />
+
+    <com.matrixx.settings.preferences.SecureSettingSwitchPreference
+        android:key="doze_tap_gesture_ambient"
+        android:title="@string/doze_gesture_ambient_title"
+        android:summary="@string/doze_gesture_ambient_summary"
+        android:defaultValue="true" />
+
 </PreferenceScreen>
