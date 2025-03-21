@@ -172,6 +172,12 @@ public class SystemNavigationGestureSettings extends RadioButtonPickerFragment i
                     R.string.button_navigation_settings_button_description));
             addClickHintForExtra(pref, R.string.button_navigation_settings_extra_button_hint);
         }
+
+        if (KEY_SYSTEM_NAV_3BUTTONS.equals(info.getKey())) {
+            pref.setExtraWidgetOnClickListener((v) -> startActivity(new Intent(
+                    LegacyNavigationSettingsFragment.LEGACY_NAVIGATION_SETTINGS)
+                    .setPackage(getContext().getPackageName())));
+        }
     }
 
     private void addClickHintForExtra(SelectorWithWidgetPreference pref, int hint) {
