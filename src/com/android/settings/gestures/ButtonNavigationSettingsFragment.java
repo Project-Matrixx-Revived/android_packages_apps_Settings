@@ -16,6 +16,11 @@
 
 package com.android.settings.gestures;
 
+<<<<<<< HEAD
+=======
+import static android.app.contextualsearch.ContextualSearchManager.FEATURE_CONTEXTUAL_SEARCH;
+
+>>>>>>> bf5cfa45966 (Settings: Hide extra settings when navigaton mode not enabled)
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 
@@ -61,6 +66,22 @@ public class ButtonNavigationSettingsFragment extends DashboardFragment {
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
+<<<<<<< HEAD
             new BaseSearchIndexProvider(com.android.settings.flags.Flags.catalystSettingsSearch()
                     ? 0 : R.xml.button_navigation_settings);
+=======
+            new BaseSearchIndexProvider(R.xml.button_navigation_settings) {
+
+                @Override
+                protected boolean isPageSearchEnabled(Context context) {
+                    /*  Hide button navigation settings from search when contextual search is
+                     *   enable to match button navigation preferences logic.
+                     */
+                    if (context.getPackageManager().hasSystemFeature(FEATURE_CONTEXTUAL_SEARCH)) {
+                        return false;
+                    }
+                    return SystemNavigationPreferenceController.is2ButtonNavigationEnabled(context);
+                }
+            };
+>>>>>>> bf5cfa45966 (Settings: Hide extra settings when navigaton mode not enabled)
 }
