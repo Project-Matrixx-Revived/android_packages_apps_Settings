@@ -1252,5 +1252,9 @@
 
     <style name="SatelliteLandingPageTheme" parent="Theme.SubSettingsBase">
         <item name="android:forceDarkAllowed">true</item>
+    <style name="Theme.Settings.LocalePicker" parent="@style/Theme.Settings">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:clipChildren">true</item>
+        <item name="android:clipToPadding">true</item>
     </style>
 </resources>

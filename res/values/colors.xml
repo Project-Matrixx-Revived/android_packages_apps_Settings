@@ -325,6 +325,7 @@
 
     <color name="gm_grey_900">#202124</color>
 
+<<<<<<< HEAD
     <!-- Safety Center Illustration Colors -->
     <color name="sc_materialColorPrimary">@android:color/system_primary_light</color>
     <color name="sc_materialColorPrimaryContainer">@android:color/system_primary_container_light</color>
@@ -338,5 +339,8 @@
 
     <color name="setup_compat_footer_primary_button_bg_color">@*android:color/system_primary_light</color>
     <color name="setup_compat_footer_primary_button_text_color">@*android:color/system_on_primary_light</color>
+=======
+   <color name="primary_text_disable_only_material_light">@*android:color/primary_text_disable_only_material_light</color>
+>>>>>>> e26356f8dac (Settings: Implement localepicker from SettingsGoogle)
 
 </resources>
