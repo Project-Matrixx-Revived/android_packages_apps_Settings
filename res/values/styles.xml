@@ -1252,6 +1252,8 @@
 
     <style name="SatelliteLandingPageTheme" parent="Theme.SubSettingsBase">
         <item name="android:forceDarkAllowed">true</item>
+    </style>
+
     <style name="Theme.Settings.LocalePicker" parent="@style/Theme.Settings">
         <item name="android:windowNoTitle">true</item>
         <item name="android:clipChildren">true</item>
