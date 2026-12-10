@@ -290,20 +290,9 @@ public class WifiDppQrCodeScannerFragment extends WifiDppQrCodeBaseFragment impl
         if (isSecurityTypeEnabled(wifiConfiguration, entrySecurity)) {
             return true;
         }
-<<<<<<< HEAD
-        // WifiEntry.getSecurity for WPA3 transition may be SAE or PSK depending on connection
-        // state, and there is no way to know if a WifiEntry is of transition mode.
-        // Give it a chance.
-        boolean isQrPskSae = (qrSecurity == WifiEntry.SECURITY_PSK
-                || qrSecurity == WifiEntry.SECURITY_SAE);
-        boolean isEntryPskSae = (entrySecurity == WifiEntry.SECURITY_PSK
-                || entrySecurity == WifiEntry.SECURITY_SAE);
-        if (isQrPskSae && isEntryPskSae) {
-=======
         // PSK config would be upgraded to SAE.
         if (entrySecurity == WifiEntry.SECURITY_SAE &&
                 isSecurityTypeEnabled(wifiConfiguration, WifiConfiguration.SECURITY_TYPE_PSK)) {
->>>>>>> f60ed97085f (wifi: Fix reachability check in WifiDppQrCodeScannerFragment [qr-2/2])
             return true;
         }
         // OPEN config would be upgraded to OWE.
