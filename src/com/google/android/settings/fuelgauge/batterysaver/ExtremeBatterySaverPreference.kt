@@ -19,6 +19,11 @@ class ExtremeBatterySaverPreference(batterySaverModeDataStore: BatterySaverModeD
     BatterySaverModePreference(batterySaverModeDataStore),
     PreferenceActionMetricsProvider,
     View.OnClickListener {
+    override val supportsWrite: Boolean
+        get() = false
+    override val purpose: Int
+        get() = 0
+
 
     companion object {}
 

@@ -9,6 +9,11 @@ import com.android.settings.R
 
 class AdaptiveBatteryTopIntroPreference :
     PreferenceMetadata, PreferenceBinding, PreferenceAvailabilityProvider {
+    override val purpose: Int
+        get() = 0
+    override fun getAvailabilityStability() = com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override val availabilityDescription: String = ""
+
 
     companion object {}
 

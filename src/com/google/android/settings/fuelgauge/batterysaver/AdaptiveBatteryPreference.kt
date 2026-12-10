@@ -19,6 +19,13 @@ class AdaptiveBatteryPreference(
     MainSwitchPreferenceBinding,
     PreferenceActionMetricsProvider,
     PreferenceAvailabilityProvider {
+    override val purpose: Int
+        get() = 0
+    override fun getAvailabilityStability() = com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override val availabilityDescription: String = ""
+    override val supportsWrite: Boolean
+        get() = false
+
 
     companion object {
         fun getAdaptiveBatteryDataStore(context: Context): KeyValueStore {

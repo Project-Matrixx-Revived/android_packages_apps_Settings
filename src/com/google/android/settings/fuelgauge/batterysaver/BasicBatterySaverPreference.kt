@@ -4,6 +4,11 @@ import com.android.settings.R
 
 class BasicBatterySaverPreference(batterySaverModeDataStore: BatterySaverModeDataStore) :
     BatterySaverModePreference(batterySaverModeDataStore) {
+    override val supportsWrite: Boolean
+        get() = false
+    override val purpose: Int
+        get() = 0
+
     companion object {}
 
     override val key: String

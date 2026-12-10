@@ -16,6 +16,11 @@ class AdaptiveBatteryExpandPreferenceGroup :
     PreferenceBinding,
     PreferenceAvailabilityProvider,
     PreferenceLifecycleProvider {
+    override val purpose: Int
+        get() = 0
+    override fun getAvailabilityStability() = com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability.STABLE_UNTIL_APK_UPDATE
+    override val availabilityDescription: String = ""
+
 
     override val key: String
         get() = "battery_saver_expand_entry"

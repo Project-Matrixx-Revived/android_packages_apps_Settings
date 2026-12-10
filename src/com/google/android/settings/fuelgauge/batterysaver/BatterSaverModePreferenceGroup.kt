@@ -6,6 +6,9 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.preference.PreferenceBinding
 
 class BatterSaverModePreferenceGroup : PreferenceGroup, PreferenceBinding {
+    override val purpose: Int
+        get() = 0
+
 
     override val key: String
         get() = "battery_saver_group"
